@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" role="img" aria-labelledby="title">
+<title id="title">Estatísticas públicas do GitHub de yasuhei</title>
+<rect width="360" height="180" rx="5" fill="#1a1b27"/>
+<g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600">
+<text x="25" y="32" fill="#70a5fd" font-size="18">Estatísticas do GitHub</text>
+<text x="25" y="72" fill="#38bdae">Estrelas recebidas</text><text x="300" y="72" fill="#70a5fd">5</text>
+<text x="25" y="99" fill="#38bdae">Commits (histórico)</text><text x="300" y="99" fill="#70a5fd">493</text>
+<text x="25" y="126" fill="#38bdae">Pull requests</text><text x="300" y="126" fill="#70a5fd">72</text>
+<text x="25" y="153" fill="#38bdae">Issues</text><text x="300" y="153" fill="#70a5fd">0</text>
+</g>
+</svg>

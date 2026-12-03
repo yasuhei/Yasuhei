@@ -55,7 +55,7 @@ Tenho interesse em arquitetura de software, engenharia de sistemas e tecnologias
 <table>
   <tr>
     <td width="50%">
-      <img src="./assets/projects/forest.png" width="100%" alt="Forestwatch" />
+      <img src="./assets/projects/forest.jpg" width="100%" alt="Forestwatch" />
       <h3>🌎 Forestwatch</h3>
       <p>Plataforma de monitoramento ambiental e visualização geográfica.</p>
       <p><strong>React · GeoJSON · Mapbox</strong></p>

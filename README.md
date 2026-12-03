@@ -52,15 +52,22 @@ Tenho interesse em arquitetura de software, engenharia de sistemas e tecnologias
 
 ## 💼 Projetos em destaque
 
-### 🌎 Forestwatch
-
-Plataforma de monitoramento ambiental com visualização geográfica e integração de dados.
-
-**Tecnologias:** React, Styled Components, GeoJSON, Mapbox e APIs REST.
-
-### ⚽ Sem Panela FC
-
-Projeto pessoal de desenvolvimento de software.
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./assets/projects/forest.png" width="100%" alt="Forestwatch" />
+      <h3>🌎 Forestwatch</h3>
+      <p>Plataforma de monitoramento ambiental e visualização geográfica.</p>
+      <p><strong>React · GeoJSON · Mapbox</strong></p>
+    </td>
+    <td width="50%">
+      <img src="./assets/projects/sem-panela.jpeg" width="100%" alt="Sem Panela FC" />
+      <h3>⚽ Sem Panela FC</h3>
+      <p>Projeto pessoal de desenvolvimento de software.</p>
+      <p><strong>Full Stack</strong></p>
+    </td>
+  </tr>
+</table>
 
 ---
 

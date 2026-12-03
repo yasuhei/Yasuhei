@@ -74,12 +74,12 @@ Tenho interesse em arquitetura de software, engenharia de sistemas e tecnologias
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yasuhei&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasuhei&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yasuhei&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=yasuhei&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" />
+  <img width="90%" src="./profile/streak.svg" alt="Sequência de contribuições no GitHub" />
 </p>
 
 ---

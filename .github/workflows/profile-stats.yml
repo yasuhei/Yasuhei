@@ -16,20 +16,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - name: Gerar estatísticas
-        uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true
-          path: profile/stats.svg
-          fail_on_error: true
       - name: Gerar linguagens
         uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
-          fail_on_error: true
+      - name: Verificar card de linguagens
+        run: |
+          if grep -q 'Something went wrong!' profile/top-langs.svg; then
+            echo "::error::Falha ao gerar card de linguagens"
+            exit 1
+          fi
       - name: Gerar sequência
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
@@ -39,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/top-langs.svg profile/streak.svg
+          git add profile/top-langs.svg profile/streak.svg
           if git diff --cached --quiet; then
             exit 0
           fi

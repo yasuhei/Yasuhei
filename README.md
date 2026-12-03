@@ -26,27 +26,27 @@ Tenho interesse em arquitetura de software, engenharia de sistemas e tecnologias
 
 ### Front-end
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,angular,nextjs,typescript,javascript,html,css,tailwind](https://skillicons.dev/icons?i=react,angular,nextjs,typescript,javascript,html,css,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,typescript,javascript,html,css,tailwind" alt="Tecnologias de front-end" />
+</p>
 
 ### Back-end
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,nodejs,nestjs](https://skillicons.dev/icons?i=java,spring,nodejs,nestjs)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs" alt="Tecnologias de back-end" />
+</p>
 
 ### Banco de dados
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Bancos de dados" />
+</p>
 
 ### Ferramentas e infraestrutura
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,idea" alt="Ferramentas e infraestrutura" />
+</p>
 
 ---
 
@@ -66,14 +66,14 @@ Projeto pessoal de desenvolvimento de software.
 
 ## 📊 Estatísticas do GitHub
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=yasuhei&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=yasuhei\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yasuhei&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yasuhei\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yasuhei&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasuhei&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="90%" src="[https://streak-stats.demolab.com?user=yasuhei&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=yasuhei\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=yasuhei&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" />
+</p>
 
 ---
 
@@ -89,6 +89,13 @@ Projeto pessoal de desenvolvimento de software.
 
 ## 🤝 Vamos nos conectar?
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/yasuhei-nakamura-9aa80a93/](https://www.linkedin.com/in/yasuhei-nakamura-9aa80a93/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://yasuhei.github.io/yasuhei-nakamura/](https://yasuhei.github.io/yasuhei-nakamura/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/yasuhei-nakamura-9aa80a93/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://yasuhei.github.io/yasuhei-nakamura/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio" />
+  </a>
+</p>
 
-\<p align="center">   \<i>Transformando ideias em soluções através da tecnologia.\</i> \</p>
+<p align="center"><i>Transformando ideias em soluções através da tecnologia.</i></p>

@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - .github/workflows/profile-stats.yml
+      - .github/scripts/generate-profile-stats.py
   workflow_dispatch:
 
 permissions:
@@ -16,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Gerar estatísticas
+        run: python3 .github/scripts/generate-profile-stats.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Gerar linguagens
         uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
         with:
@@ -37,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/top-langs.svg profile/streak.svg
+          git add profile/stats.svg profile/top-langs.svg profile/streak.svg
           if git diff --cached --quiet; then
             exit 0
           fi
